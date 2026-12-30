@@ -6,6 +6,10 @@ Você conecta os números de WhatsApp (o seu ou os dos clientes) e dá a cada n�
 Cada agente tem um jeito de falar e uma base de conhecimento. Depois é só importar uma lista de contatos e iniciar uma campanha: o agente puxa conversa, responde as dúvidas, percebe quem tem interesse e chama alguém da equipe na hora certa.
 Tudo aparece ao vivo numa tela parecida com a do WhatsApp, e dá para assumir qualquer conversa com um clique.
 
+[![Veja o agente funcionando (vídeo de 40 s)](docs/demo-capa.jpg)](docs/demo.mp4)
+
+<sub>▶️ Clique na imagem para ver o vídeo. Demonstração ilustrativa, com dados fictícios.</sub>
+
 | | |
 |---|---|
 | **Front e back** | Next.js 16 (App Router, TypeScript), React 19, Tailwind CSS 4 |
